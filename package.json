@@ -1,0 +1,17 @@
+{
+  "name": "nuvio-tv-config",
+  "private": true,
+  "description": "Minha configuração do Nuvio TV (addons dublados PT-BR, descrições em português) e script para aplicar em outras TVs Samsung.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "setup:samsung": "node scripts/setup-samsung.mjs",
+    "test:addons": "node scripts/test-addons.mjs"
+  },
+  "dependencies": {
+    "nuvio-tv-installer": "https://github.com/NuvioMedia/NuvioTVSmart/releases/latest/download/NuvioTVSmart-Installer-CLI.tgz",
+    "undici": "^6.21.0"
+  }
+}

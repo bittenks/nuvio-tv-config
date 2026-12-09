@@ -1,0 +1,50 @@
+{
+  "$comment": "Configuração do Nuvio TV (Samsung/LG). A ordem dos addons é a prioridade na tela de fontes.",
+  "addons": [
+    {
+      "name": "Nuvio Catalog Addon",
+      "url": "https://catalog.nuvio.tv/%7B%22language%22%3A%22pt-BR%22%2C%22region%22%3A%22BR%22%7D/manifest.json",
+      "why": "Catálogos da tela inicial com títulos e descrições em português, região Brasil."
+    },
+    {
+      "name": "FenixFlix",
+      "url": "https://fenixflix.fenixhub.online/manifest.json",
+      "why": "Filmes, séries, novelas, doramas e animes dublados em PT-BR. Links diretos até 4K, rápido."
+    },
+    {
+      "name": "Iracemaflix",
+      "url": "https://iracemaflix-addon.eu.cc/manifest.json",
+      "why": "Dublado e legendado, também canais de TV, novelas e doramas. Mais lento (~15 s por busca)."
+    },
+    {
+      "name": "Torrentio",
+      "url": "https://torrentio.strem.fun/providers=yts,eztv,rarbg,1337x,thepiratebay,kickasstorrents,torrentgalaxy,magnetdl,horriblesubs,nyaasi,tokyotosho,anidex,comando,bludv,micoleaodublado|language=portuguese/manifest.json",
+      "why": "Torrents com as fontes brasileiras (Comando, BluDV, Mico-Leão Dublado) e português primeiro. Alguns provedores bloqueiam por DNS: use DNS 1.1.1.1 na TV."
+    },
+    {
+      "name": "OpenSubtitles v3",
+      "url": "https://opensubtitles-v3.strem.io",
+      "why": "Legendas."
+    },
+    {
+      "name": "Adult Stremio Addon",
+      "url": "https://asa.00696900.xyz/manifest.json",
+      "why": "Conteúdo adulto. Só é instalado com --include-optional.",
+      "optional": true
+    }
+  ],
+  "remove": [
+    {
+      "url": "https://94c8cb9f702d-brazuca-torrents.baby-beamup.club",
+      "why": "Brazuca Torrents responde erro 500/429 para todos os títulos (dez/2026)."
+    },
+    {
+      "url": "https://v3-cinemeta.strem.io",
+      "why": "Catálogo padrão em inglês, substituído pelo Nuvio Catalog em PT-BR."
+    }
+  ],
+  "tmdb": {
+    "enabled": true,
+    "language": "pt-br"
+  }
+}
